@@ -1,0 +1,105 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Theme variables - defaults (light theme) */
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --card: #f7f7f7;
+  --text: #000000;
+  --muted: #666666;
+  --accent: #009688;
+  --accent-strong: #00796b;
+  --accent-alt: #80cbc4;
+  --overlay: rgba(0,0,0,0.08);
+  --input-bg: #ffffff;
+  --input-border: #cccccc;
+  color-scheme: light;
+  color: var(--text);
+  background-color: var(--bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Dark theme overrides */
+    --bg: #0f1111;
+    --surface: #0f1111;
+    --card: #181818;
+    --text: rgba(255,255,255,0.92);
+    --muted: rgba(255,255,255,0.6);
+    --accent: #00b59a;
+    --accent-strong: #008f73;
+    --accent-alt: #80cbc4;
+    --overlay: rgba(0,0,0,0.35);
+    --input-bg: #2b2b2b;
+    --input-border: #3c3c3c;
+    color-scheme: dark;
+    color: var(--text);
+    background-color: var(--bg);
+  }
+  a:hover {
+    color: #9aa0ff;
+  }
+}

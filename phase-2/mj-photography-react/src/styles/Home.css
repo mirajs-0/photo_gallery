@@ -1,0 +1,248 @@
+/* Home Page */
+.home-page {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Featured Gallery - Home Page */
+.featured-gallery-home {
+  width: 100%;
+  padding: 60px 40px;
+  text-align: center;
+  background: var(--card);
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.featured-gallery-home h2 {
+  margin: 0 0 40px 0;
+  color: var(--text);
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  font-weight: 700;
+}
+
+.gallery-grid-home {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* About Section - Home Page */
+.about {
+  width: 100%;
+  padding: 60px 40px;
+  text-align: center;
+  max-width: 100%;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.about-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about h2 {
+  margin: 0 0 30px 0;
+  color: var(--text);
+  font-size: clamp(1.6rem, 4vw, 2.5rem);
+  font-weight: 700;
+}
+
+.about p {
+  margin: 0 0 20px 0;
+  color: #555;
+  font-size: clamp(0.95rem, 2vw, 1.1rem);
+  line-height: 1.8;
+}
+
+.about p:last-child {
+  margin-bottom: 0;
+}
+
+/* CTA Section - Home Page */
+.cta {
+  position: relative;
+  width: 100%;
+  min-height: 400px;
+  padding: 80px 40px;
+  text-align: center;
+  color: var(--surface);
+  /* fallback color if background image is missing */
+  background-color: var(--accent-strong);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.cta-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1;
+}
+
+.cta-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.cta h2 {
+  margin: 0 0 20px 0;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  font-weight: 700;
+}
+
+.cta p {
+  margin: 0 0 30px 0;
+  font-size: clamp(0.95rem, 2.5vw, 1.3rem);
+  line-height: 1.7;
+}
+
+/* Tablet: 768px to 991px */
+@media (max-width: 991px) {
+  .featured-gallery-home {
+    padding: 50px 30px;
+  }
+
+  .featured-gallery-home h2 {
+    margin: 0 0 30px 0;
+    font-size: clamp(1.5rem, 4vw, 2.3rem);
+  }
+
+  .gallery-grid-home {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  .about {
+    padding: 50px 30px;
+  }
+
+  .about h2 {
+    font-size: clamp(1.3rem, 3.5vw, 2rem);
+  }
+
+  .about p {
+    font-size: clamp(0.9rem, 1.8vw, 1rem);
+  }
+
+  .cta {
+    min-height: 350px;
+    padding: 60px 30px;
+  }
+
+  .cta h2 {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+  }
+
+  .cta p {
+    font-size: clamp(0.9rem, 2vw, 1.2rem);
+  }
+}
+
+/* Mobile: 576px to 767px */
+@media (max-width: 767px) {
+  .featured-gallery-home {
+    padding: 40px 20px;
+  }
+
+  .featured-gallery-home h2 {
+    margin: 0 0 25px 0;
+    font-size: clamp(1.3rem, 3.5vw, 2rem);
+  }
+
+  .gallery-grid-home {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+  }
+
+  .about {
+    padding: 40px 20px;
+  }
+
+  .about h2 {
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+    margin: 0 0 20px 0;
+  }
+
+  .about p {
+    font-size: clamp(0.85rem, 1.6vw, 0.95rem);
+    margin: 0 0 15px 0;
+  }
+
+  .cta {
+    min-height: 300px;
+    padding: 40px 20px;
+    background-attachment: scroll;
+  }
+
+  .cta h2 {
+    font-size: clamp(1.3rem, 3.5vw, 2.2rem);
+    margin: 0 0 15px 0;
+  }
+
+  .cta p {
+    font-size: clamp(0.85rem, 1.8vw, 1.1rem);
+    margin: 0 0 20px 0;
+  }
+}
+
+/* Small Mobile: under 576px */
+@media (max-width: 575px) {
+  .featured-gallery-home {
+    padding: 30px 15px;
+  }
+
+  .featured-gallery-home h2 {
+    margin: 0 0 20px 0;
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+  }
+
+  .gallery-grid-home {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .about {
+    padding: 30px 15px;
+  }
+
+  .about h2 {
+    font-size: clamp(1.1rem, 2.5vw, 1.6rem);
+    margin: 0 0 18px 0;
+  }
+
+  .about p {
+    font-size: clamp(0.8rem, 1.4vw, 0.9rem);
+    margin: 0 0 12px 0;
+  }
+
+  .cta {
+    min-height: 250px;
+    padding: 30px 15px;
+    background-attachment: scroll;
+  }
+
+  .cta h2 {
+    font-size: clamp(1.2rem, 3vw, 2rem);
+    margin: 0 0 12px 0;
+  }
+
+  .cta p {
+    font-size: clamp(0.8rem, 1.5vw, 1rem);
+    margin: 0 0 18px 0;
+  }
+}

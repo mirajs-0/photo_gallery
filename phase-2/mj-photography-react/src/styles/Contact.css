@@ -1,0 +1,32 @@
+/* Contact Page */
+.contact-page {
+  width: 100%;
+  padding: 60px 40px;
+  box-sizing: border-box;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+.contact-page h2 {
+  font-size: clamp(1.8rem, 5vw, 2.4rem);
+  margin: 0 0 20px 0;
+  color: var(--text);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 30px;
+}
+
+@media (max-width: 991px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.contact-info {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 8px;
+}
